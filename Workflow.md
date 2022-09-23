@@ -1,4 +1,4 @@
-We will be using git flow as our main workflow pattern. You can also read more about Git Flow here. In short, we will be creating branches for reach feature and these will be the `dev branches`. They will be subsequently merged back into main once the feature is completed and reviewed. You can find a breakdown of the steps you should take to create a new feature branch below:
+We will be using git flow as our main workflow pattern. You can also read more about Git Flow [here](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). In short, we will be creating branches for reach feature and these will be the `dev branches`. They will be subsequently merged back into main once the feature is completed and reviewed. You can find a breakdown of the steps you should take to create a new feature branch below:
 
 1. Checkout the main branch: `git checkout main`
 2. Pull latest changes from the main branch: `git pull`
