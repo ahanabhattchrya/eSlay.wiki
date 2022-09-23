@@ -10,5 +10,5 @@ We will be using git flow as our main workflow pattern. You can also read more a
 5. Make changes and use `git add .`, `git commit -m`, and `git push` flow to push changes
     - Commit messages should always be reasonably descriptive.
     - Commit very often. Push often.
-6. When changes are complete, make a pull request.
+6. When changes are complete, make a [pull request](https://github.com/ahanabhattchrya/eSlay/wiki/Pull-Request-Format).
 7. Delete your branch on github once the pull request has been approved.
